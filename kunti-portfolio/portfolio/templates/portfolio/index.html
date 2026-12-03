@@ -1,0 +1,340 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kunti Sarki</title>
+<meta name="description" content="Portfolio of Kunti Sarki, a final-year Computer Science student specializing in data science, machine learning and full-stack development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'portfolio/css/style.css' %}">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">KS</span>
+      Kunti Sarki
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="links" id="navLinks">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div style="padding-top: 20px;"></div>
+        <h1>Hi, I'm <em>Kunti Sarki</em></h1>
+        <p class="hero-role" style="font-size:21px; font-weight:600; color:var(--ink-soft); margin:8px 0 0; display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+          Data Scientist
+          <span style="color:var(--peach);">|</span>
+          ML &amp; NLP
+          <span style="color:var(--peach);">|</span>
+          RAG &amp; LLM Apps
+        </p>
+        <p class="hero-role">I build machine learning models, NLP pipelines, and RAG-powered assistants that turn real-world data into useful tools, backed by FastAPI, Django, and Next.js.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View my work →</a>
+          <a class="btn btn-ghost" href="#contact">Let's talk</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>20+</b><span>Projects built</span></div>
+          <div class="stat"><b>5+</b><span>Certifications</span></div>
+          <div class="stat"><b>2026</b><span>Graduating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-frame">
+          <img src="{% static 'portfolio/photo.jpg' %}" alt="Kunti Sarki"
+          style="width:100%;height:100%;object-fit:cover;border-radius:28px;">
+        </div>
+        <div class="float-chip chip-2"><span class="dot"></span>Open to Data Science & ML internships</div> 
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2 style="font-size:34px;">From classroom lectures to real-world data problems</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>I'm a Computer Science student at IIMS College (Taylor's University), currently in my final year and building toward a career as a Data Scientist, with a strong interest in Machine Learning and Applied AI. My work sits at the intersection of Data Science, Machine Learning, and Applied AI — I enjoy working on projects where data needs to be collected, analyzed, and turned into practical solutions.</p>
+          <p>That's shown up in projects such as scraping and structuring live job postings from Nepal's market, comparing regression models for salary prediction, and building a RAG chatbot that uses real data to provide grounded answers. I've also spent time on the frontend and UI/UX side, from Next.js dashboards to Figma app flows for accessibility-focused products.</p>
+          <p>I learn best by building real projects, experimenting with new technologies, and learning from experienced developers and data professionals. I'm currently looking for a Data Science or AI-focused internship where I can apply my skills, gain real-world experience, and continue growing as a Data Scientist.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-row"><span>Location</span><span>Kathmandu, Nepal</span></div>
+          <div class="info-row"><span>Education</span><span>BSc Computer Science · IIMS / Taylor's University · 2023–Present</span></div>
+          <div class="info-row"><span>Focus</span><span>Data Science · Machine Learning · Applied AI</span></div>
+          <div class="info-row"><span>Tech</span><span>Python · SQL · Scikit-learn · Pandas</span></div>
+          <div class="info-row"><span>Languages</span><span>English · Nepali · Hindi</span></div>
+          <div class="info-row"><span>Open to</span><span>Data Science &amp; AI Internships</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section id="skills" style="background:var(--surface-2);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2 style="font-size:34px;">From data and models to useful applications</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card featured">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </span>
+            <div>
+              <h3>Data Science &amp; AI</h3>
+              <span class="sub">Where I do most of my work</span>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Pandas</span>
+            <span class="tag">Scikit-learn</span><span class="tag">NLP · TF-IDF</span><span class="tag">RAG · ChromaDB</span>
+            <span class="tag">Gemini &amp; NVIDIA NIM APIs</span><span class="tag">PySpark · Hive</span>
+            <span class="tag">Matplotlib · Seaborn</span><span class="tag">Tableau</span>
+            <span class="tag">Streamlit</span><span class="tag">EDA · Data Cleaning</span>
+            <span class="tag">Playwright · BeautifulSoup</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <div>
+              <h3>Web &amp; Backend</h3>
+              <span class="sub">Turning models into apps</span>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Django</span><span class="tag">FastAPI</span><span class="tag">React · Next.js</span>
+            <span class="tag">TypeScript</span><span class="tag">Node.js · Express</span><span class="tag">MongoDB</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+            </span>
+            <div>
+              <h3>Tools &amp; Workflow</h3>
+              <span class="sub">How I build and collaborate</span>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Git &amp; GitHub</span><span class="tag">Figma · UI/UX</span><span class="tag">Excel</span>
+            <span class="tag">Microsoft Office</span><span class="tag">QA Testing</span><span class="tag">Documentation</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2 style="font-size:34px;">Projects worth a closer look</h2>
+        <p>A collection of Data Science, ML, and AI projects, alongside selected web development and UI/UX work. Filter by track or explore everything.</p>
+      </div>
+
+      <div class="filter-row" id="filterRow">
+        <button class="filter-btn active" data-filter="all">All work</button>
+        <button class="filter-btn" data-filter="ml">Data &amp; ML</button>
+        <button class="filter-btn" data-filter="web">Web &amp; Backend</button>
+        <button class="filter-btn" data-filter="ux">UI/UX</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+
+        <article class="project-card" data-cat="ml">
+          <div class="project-top"><h3>Nepali Job Market Intelligence Assistant</h3><span class="project-year">2026</span></div>
+          <p>Scraped 249 live postings from Merojob with Playwright, used an LLM to extract structured skills and salary data, then compared Random Forest against Linear Regression for salary prediction (Random Forest reached a test R² of 0.464). Wrapped it all in a RAG chatbot over ChromaDB that answers job-market questions with source citations and knows when to refuse.</p>
+          <div class="project-tags"><span>Python</span><span>Playwright</span><span>Scikit-learn</span><span>ChromaDB</span><span>NVIDIA NIM</span><span>Streamlit</span></div>
+          <a class="project-link" href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a>
+        </article>
+
+        <article class="project-card" data-cat="web ml">
+          <div class="project-top"><h3>NagarConnect</h3><span class="project-year">2026</span></div>
+          <p>A community issue-reporting platform for local government, built with a team. I worked as data analyst and frontend developer — analyzing complaint data to shape the priority-scoring logic and building the Next.js/React/Redux interface, alongside a Node.js + MongoDB backend and a TF-IDF classification pipeline for incoming complaints.</p>
+          <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>MongoDB</span><span>Scikit-learn</span></div>
+          <a class="project-link" href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a>
+        </article>
+
+        <article class="project-card" data-cat="web ml">
+          <div class="project-top"><h3>NLP Toolkit — Language Assistant</h3><span class="project-year">2026</span></div>
+          <p>A small AI toolkit for multi-language translation, automatic summarization and sentiment analysis, powered by the Gemini API with a FastAPI backend and a responsive front end.</p>
+          <div class="project-tags"><span>Python</span><span>Gemini API</span><span>FastAPI</span><span>NLP</span></div>
+          <a class="project-link" href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-top"><h3>Django Workout Tracker</h3><span class="project-year">2026</span></div>
+          <p>A full-stack Django app showing a weekly workout schedule with exercise details and linked video guides. Built with template inheritance, dynamic URL routing and static file handling into a mobile-friendly, multi-page interface.</p>
+          <div class="project-tags"><span>Python</span><span>Django</span><span>HTML/CSS</span></div>
+          <a class="project-link" href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a>
+        </article>
+
+        <article class="project-card" data-cat="ux">
+          <div class="project-top"><h3>SignSpeak</h3><span class="project-year">2026</span></div>
+          <p>A full mobile app concept helping deaf and mute users learn sign language — designed onboarding, authentication and an A–Z alphabet-based learning system, plus high-fidelity dashboard, quiz and progress-tracking screens focused on accessible navigation.</p>
+          <div class="project-tags"><span>Figma</span><span>UI/UX Design</span><span>Accessibility</span></div>
+          <a class="project-link" href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a>
+        </article>
+
+        <article class="project-card" data-cat="ml">
+          <div class="project-top"><h3>Fraud Detection Pipeline</h3><span class="project-year">2025</span></div>
+          <p>A large-scale fraud-detection pipeline using Hive and PySpark, with scalable ETL workflows built to process large datasets and surface suspicious behaviors and hidden anomalies.</p>
+          <div class="project-tags"><span>Hive</span><span>PySpark</span><span>ETL</span></div>
+          <a class="project-link" href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+       <section id="education" style="background:var(--surface-2);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Journey</p>
+        <h2 style="font-size:34px;">Education, Training &amp; Certificates</h2>
+      </div>
+            <div class="split-3">
+        <div>
+          <h3 style="font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:22px;font-family:var(--mono);">Education</h3>
+          <div class="timeline">
+            <div class="t-item">
+              <span class="t-date">2023 — Present</span>
+              <h3>BSc (Hons) Computer Science</h3>
+              <p>IIMS College, in academic partnership with Taylor's University, Kathmandu.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-date">2019 — 2021</span>
+              <h3>+2 Science</h3>
+              <p>Modern Public Secondary School.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-date">2017</span>
+              <h3>SEE</h3>
+              <p>Pashupati Secondary School.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:22px;font-family:var(--mono);">Training</h3>
+          <div class="timeline">
+            <div class="t-item">
+              <span class="t-date">Workshops</span>
+              <h3>Applied training</h3>
+              <p>UI/UX, Git &amp; GitHub, ML model &amp; AI automation, JavaScript, Flutter, QA testing.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-date">Ongoing</span>
+              <h3>Self-directed projects</h3>
+              <p>Shipping independent ML, NLP and Django projects to apply coursework to real problems.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:22px;font-family:var(--mono);">Certificates</h3>
+          <div class="cert-list">
+            <div class="cert-item"><span class="badge">AWS</span> AWS Cloud Practitioner Essentials</div>
+            <div class="cert-item"><span class="badge">DS</span> Data Science with Python</div>
+            <div class="cert-item"><span class="badge">ECC</span> Hack an AI Agent Live- EC-Council</div>
+            <div class="cert-item"><span class="badge">AI</span> AI Literacy for All</div>
+            <div class="cert-item"><span class="badge">XL</span> Introduction to MS Excel</div>
+          </div>
+        </div>
+      </div>
+      
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <p class="eyebrow" style="color:#A9B4D8;margin-bottom:10px;">Contact</p>
+          <h2>Let's build something worth shipping.</h2>
+          <p>Open to Django development and data/AI internship opportunities. The fastest way to reach me is email — the form sends straight to my inbox.</p>
+          <div class="contact-methods">
+            <a href="mailto:kuntisarki501@gmail.com">
+              <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg></span>
+              kuntisarki501@gmail.com
+            </a>
+            <a href="tel:+9779814525883">
+              <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.36 1.78.7 2.6a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.48-1.27a2 2 0 012.11-.45c.82.34 1.7.58 2.6.7A2 2 0 0122 16.92z"/></svg></span>
+              +977 981-4525883
+            </a>
+            <a href="#" onclick="return false;">
+              <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c4-4.5 8-8.14 8-12a8 8 0 10-16 0c0 3.86 4 7.5 8 12z"/><circle cx="12" cy="9" r="3"/></svg></span>
+              Kathmandu, Nepal
+            </a>
+          </div>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/kunti-sarki-143aa9333/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4V8h4v1.5A5 5 0 0116 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://github.com/kuntisarki501-netizen" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+            <a href="mailto:kuntisarki501@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg></a>
+          </div>
+        </div>
+
+        <form class="form-card" id="contactForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="fname">Name</label>
+              <input id="fname" name="fname" type="text" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="femail">Email</label>
+              <input id="femail" name="femail" type="email" placeholder="you@email.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fsubject">Subject</label>
+            <input id="fsubject" name="fsubject" type="text" placeholder="Internship opportunity, collaboration, etc.">
+          </div>
+          <div class="field">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="fmessage" rows="4" placeholder="Tell me a bit about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send message</button>
+          <p class="form-note">Opens your email app with this message ready to send to kuntisarki501@gmail.com.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> Kunti Sarki. Built with care in Kathmandu. · <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="{% static 'portfolio/js/main.js' %}"></script>
+</body>
+</html>
