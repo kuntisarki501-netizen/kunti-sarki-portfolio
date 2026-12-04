@@ -2,9 +2,7 @@
 
 A responsive personal portfolio for a Data Science and Machine Learning student, built as a real Django project and deployed on Render.
 
-**Live site:** https://kunti-sarki.onrender.com
-
-![Portfolio preview](git.png)
+**Live site:** https://kunti-sarki-portfolio.onrender.com/
 
 ## About this project
 
